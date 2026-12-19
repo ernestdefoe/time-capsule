@@ -319,7 +319,7 @@
     font-size: 12px;
 
     .icon {
-      margin-right: 3px;
+      margin-inline-end: 3px;
       opacity: 0.8;
     }
   }
@@ -339,15 +339,15 @@
   }
 
   .Button--text {
-    padding-left: 0;
-    padding-right: 0;
+    padding-inline-start: 0;
+    padding-inline-end: 0;
     color: var(--primary-color);
     font-weight: 600;
   }
 
   .TimeCapsuleCard-delete {
     color: var(--muted-color);
-    margin-left: auto;
+    margin-inline-start: auto;
   }
 }
 
@@ -668,7 +668,7 @@
   }
 
   .TimeCapsuleLetter-delete {
-    margin-left: auto;
+    margin-inline-start: auto;
     color: var(--muted-color);
   }
 }
@@ -707,7 +707,7 @@
   .TimeCapsuleLightbox-close {
     position: absolute;
     top: 14px;
-    right: 14px;
+    inset-inline-end: 14px;
     color: #fff;
     background: rgba(255, 255, 255, 0.15);
   }
@@ -716,11 +716,11 @@
 // The first read: the flap lifts, the seal breaks, the letter rises out.
 .TimeCapsuleUnseal {
   position: absolute;
-  left: 50%;
+  inset-inline-start: 50%;
   top: 40px;
   width: 260px;
   height: 170px;
-  margin-left: -130px;
+  margin-inline-start: -130px;
   z-index: 2;
   perspective: 600px;
   animation: tc-fade-out 0.45s ease 1.3s forwards;
@@ -746,9 +746,9 @@
 
   .TimeCapsuleUnseal-seal {
     position: absolute;
-    left: 50%;
+    inset-inline-start: 50%;
     top: 92px;
-    margin-left: -22px;
+    margin-inline-start: -22px;
     animation: tc-seal-break 0.45s ease 0.35s forwards;
   }
 }
@@ -879,7 +879,7 @@
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
-  text-align: left;
+  text-align: start;
 
   &:hover {
     background: var(--control-bg);
@@ -922,7 +922,7 @@
   .TimeCapsulePhotos-remove {
     position: absolute;
     top: 4px;
-    right: 4px;
+    inset-inline-end: 4px;
     width: 26px;
     height: 26px;
     padding: 0;
@@ -981,8 +981,8 @@
 
   .TimeCapsuleSealing-letter {
     position: absolute;
-    left: 18px;
-    right: 18px;
+    inset-inline-start: 18px;
+    inset-inline-end: 18px;
     top: -60px;
     height: 120px;
     border-radius: 4px;
@@ -1011,9 +1011,9 @@
 
   .TimeCapsuleSealing-seal {
     position: absolute;
-    left: 50%;
+    inset-inline-start: 50%;
     top: 78px;
-    margin-left: -22px;
+    margin-inline-start: -22px;
     z-index: 4;
     opacity: 0;
     transform: scale(2.2);
