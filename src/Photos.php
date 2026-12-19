@@ -118,7 +118,9 @@ class Photos
         }
         $bytes = (int) $limit;
         $unit = strtolower(substr($limit, -1));
-        $bytes *= match ($unit) { 'g' => 1024 ** 3, 'm' => 1024 ** 2, 'k' => 1024, default => 1 };
+        $bytes *= match ($unit) {
+            'g' => 1024 ** 3, 'm' => 1024 ** 2, 'k' => 1024, default => 1
+        };
 
         return max(0, intdiv($bytes - memory_get_usage(), self::BYTES_PER_PIXEL));
     }

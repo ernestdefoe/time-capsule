@@ -72,6 +72,7 @@ class Vault
         if (strlen($raw) <= $size) {
             return null;
         }
+
         try {
             $key = $this->key();
         } catch (KeyMissing|KeyBusy) {

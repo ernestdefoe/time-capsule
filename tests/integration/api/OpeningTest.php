@@ -399,4 +399,3 @@ class OpeningTest extends TestCase
         $this->assertSame(0, $this->notifications('timeCapsuleCommunityOpened', 2), 'member without the permission');
     }
 }
-

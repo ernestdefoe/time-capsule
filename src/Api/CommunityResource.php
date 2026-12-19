@@ -96,7 +96,7 @@ class CommunityResource extends AbstractDatabaseResource
     /**
      * A sealed one only; a day between an hour from now and the forum's limit; and once members
      * have written for a day, it can only move later. (One sealed at a time is checked under the
-     * lock in saveModel().)
+     * lock in saveModel().).
      *
      * @param Community $model
      * @param Context $context
